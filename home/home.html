@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="content">
+        <h1>Welcome to our Rock-Papar-Scissors Game</h1>
+        <p>click the start button to start game</p>
+        <button id="home-btn">START GAME</button>
+    </div>
+
+    <script defer>
+        let HomeBtn = document.querySelector('#home-btn')
+        HomeBtn.addEventListener('click',()=>{
+            window.location.assign("../index.html")
+        })
+        console.log(HomeBtn)
+
+    </script>
+</body>
+
+</html>

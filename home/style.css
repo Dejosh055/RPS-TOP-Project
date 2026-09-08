@@ -1,0 +1,53 @@
+html{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+*,::after,::before{
+    inherits: true;
+}
+
+ body{
+    display:flex;
+    /* width:100%; */
+    margin:50px;
+    justify-content:center;
+    align-items:center;
+     height:100vh; 
+    background-color:#2c1f1f;
+} 
+ p{
+    font-family: cursive;
+    color:#04ec04;
+    font-size:24px;
+    margin-left:20px;
+    
+ }
+h1{
+    font-family: cursive;
+    color:#04ec04;
+    padding:10px;
+    display: block;
+}
+button{
+    background-color:#04ec04;
+    color: #ffff;
+    width:150px;
+    padding:10px;
+    margin-left:150px;
+    font-size:15px;
+    border:none;
+    border-radius:10px;
+    font-weight: bold;
+    text-align: center;
+}
+ button a{
+    display: none;
+ }
+button:hover{
+    background:transparent;
+    border:solid 2px #04ec04;
+    color:#04ec04;
+    border-radius:10px;
+}
